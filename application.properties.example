@@ -1,0 +1,23 @@
+# Glam Inventory — ejemplo de configuración.
+# Copia este archivo como src/main/resources/application.properties
+# y pon tus datos reales. NO subas application.properties con credenciales a GitHub.
+# También puedes usar variables de entorno en lugar de este archivo.
+
+server.port=8080
+
+spring.datasource.url=jdbc:postgresql://localhost:5432/glam_inventory
+spring.datasource.username=postgres
+spring.datasource.password=TU_PASSWORD
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=false
+
+# JWT secret (HS256, mínimo 32 caracteres). Cambia este valor en producción.
+# En producción usa la variable de entorno JWT_SECRET.
+jwt.secret=TU_SECRETO_JWT_MINIMO_32_CARACTERES
+jwt.expiration-ms=86400000
+
+# Datos de demostración (admin / admin123 + 5 productos de ejemplo).
+# Desactívalos con SEED_DEMO_DATA=false.
+app.seed-demo-data=true
